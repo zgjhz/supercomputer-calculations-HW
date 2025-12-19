@@ -1,0 +1,1 @@
+./dot_sections --bench > dot_sections_bench.csv

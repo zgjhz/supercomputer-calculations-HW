@@ -1,0 +1,1 @@
+./4_max_min/row_minmax --nrows 2000 --ncols 2000 --threads 4

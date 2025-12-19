@@ -1,0 +1,1 @@
+g++-14 -O3 -fopenmp -std=gnu++17 dot_sections.cpp -o dot_sections

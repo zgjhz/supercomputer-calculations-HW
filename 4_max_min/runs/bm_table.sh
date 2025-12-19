@@ -1,0 +1,1 @@
+./4_max_min/row_minmax --bench > 4_max_min/bm_table.csv

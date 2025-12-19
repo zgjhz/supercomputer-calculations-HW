@@ -1,0 +1,1 @@
+g++-14 -O3 -fopenmp -std=gnu++17 uneven.cpp -o uneven

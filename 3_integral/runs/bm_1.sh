@@ -1,0 +1,1 @@
+./3_integral/integral --func sin --a 0 --b 3.1415926535 --N 5000000 --threads 8

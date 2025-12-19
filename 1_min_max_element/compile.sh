@@ -1,0 +1,1 @@
+g++-14 -fopenmp -std=c++17 main.cpp -o minmax_omp

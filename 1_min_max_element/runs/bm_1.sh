@@ -1,0 +1,1 @@
+./minmax_omp --n 10000000 --threads 8 --method reduction

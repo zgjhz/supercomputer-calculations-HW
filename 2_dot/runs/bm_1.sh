@@ -1,0 +1,1 @@
+./2_dot/dot_omp --n 10000000 --threads 8 --method reduction

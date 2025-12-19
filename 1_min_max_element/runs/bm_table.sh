@@ -1,0 +1,1 @@
+./minmax_omp --bench > bm_table.csv

@@ -39,3 +39,13 @@
 
 # debug information files
 *.dwo
+
+8_dot/bench_M5000_N5000.txt
+8_dot/bench_M2000_N5000.txt
+8_dot/bench_M1000_N10000.txt
+8_dot/bench_M500_N5000.txt
+8_dot/bench*
+8_dot/data.txt
+
+.DS_Store
+.vscode

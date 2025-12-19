@@ -1,0 +1,1 @@
+./3_integral/integral --bench > bm_table.csv

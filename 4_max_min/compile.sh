@@ -1,0 +1,1 @@
+g++-14 -O3 -fopenmp -std=c++17 4_max_min/max_min.cpp -o 4_max_min/row_minmax
